@@ -1,0 +1,1 @@
+A partir do tema escolhido por cada equipe para o desenvolvimento do pré-projeto e com base no modelo conceitual de dados(MCD), elaborar o Modelo Entidade-Relaciomento(MER).

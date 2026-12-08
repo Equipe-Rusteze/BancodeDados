@@ -1,0 +1,1 @@
+A partir do tema escolhido por cada equipe para o desenvolvimento do pré-projeto; elaborar a modelagem conceitual de dados(MCD)
