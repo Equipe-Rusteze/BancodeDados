@@ -1,0 +1,1 @@
+A partir do tema escolhido por cada equipe para o desenvolvimento do pré-projeto e com base no Modelo Entidade-Relacionamento(MER), elaborar o Modelo Lógico de Dados(MLD) e o Modelo Físico de Dados(MFD).
