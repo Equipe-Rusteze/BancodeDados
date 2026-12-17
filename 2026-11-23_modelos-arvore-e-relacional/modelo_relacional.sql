@@ -1,4 +1,3 @@
-
 CREATE TABLE cidade (
     id_cidade INTEGER PRIMARY KEY,
     nome TEXT NOT NULL
@@ -8,7 +7,7 @@ CREATE TABLE bairro (
     id_bairro INTEGER PRIMARY KEY,
     nome TEXT NOT NULL,
     id_cidade INTEGER NOT NULL,
-    FOREIGN KEY (id_cidade) REFERENCES cidade(id_cidade)s
+    FOREIGN KEY (id_cidade) REFERENCES cidade(id_cidade)
 );
 
 CREATE TABLE aluno (
